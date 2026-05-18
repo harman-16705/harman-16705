@@ -1,4 +1,17 @@
-## Hi there 👋
+# I'm Harman
+Full Stack & AI Developer
+Building scalable Web applications, AI-powered systems, and modern 3D web experiences.
+
+Focused on:
+* MERN Stack Development
+* DSA & Problem Solving
+* Machine Learning + Deep Learning
+* Generative AI
+* DevOps & Scalable Deployment
+* Three.js + GSAP Animations
+
+Active hackathon builder who loves turning ideas into real-world products...
+
 
 <!--
 **harman-16705/harman-16705** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
